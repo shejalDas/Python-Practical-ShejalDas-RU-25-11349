@@ -1,0 +1,5 @@
+Total lines: 20
+Total words: 88
+Total characters: 1040
+Severity counts: {'INFO': 12, 'WARNING': 4, 'ERROR': 4}
+Top 5 words: [('info', 12), ('server', 8), ('started', 4), ('successfully', 4), ('warning', 4)]
